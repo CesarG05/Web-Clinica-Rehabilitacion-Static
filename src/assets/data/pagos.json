@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "codComprobante": "PAG0001",
+    "fechaPago": "2025-03-01T10:15:00",
+    "metodoPagoId": 1,
+    "totalBruto": 500,
+    "valorDescuento": 0,
+    "totalNeto": 500,
+    "usuarioId": 1
+  },
+  {
+    "id": 2,
+    "codComprobante": "PAG0002",
+    "fechaPago": "2025-03-01T12:40:00",
+    "metodoPagoId": 2,
+    "totalBruto": 300,
+    "valorDescuento": 20,
+    "totalNeto": 280,
+    "usuarioId": 2
+  },
+  {
+    "id": 3,
+    "codComprobante": "PAG0003",
+    "fechaPago": "2025-03-02T09:30:00",
+    "metodoPagoId": 1,
+    "totalBruto": 700,
+    "valorDescuento": 50,
+    "totalNeto": 650,
+    "usuarioId": 3
+  },
+  {
+    "id": 4,
+    "codComprobante": "PAG0004",
+    "fechaPago": "2025-03-02T14:10:00",
+    "metodoPagoId": 2,
+    "totalBruto": 200,
+    "valorDescuento": 0,
+    "totalNeto": 200,
+    "usuarioId": 4
+  },
+  {
+    "id": 5,
+    "codComprobante": "PAG0005",
+    "fechaPago": "2025-03-03T11:05:00",
+    "metodoPagoId": 1,
+    "totalBruto": 450,
+    "valorDescuento": 0,
+    "totalNeto": 450,
+    "usuarioId": 5
+  },
+  {
+    "id": 6,
+    "codComprobante": "PAG0006",
+    "fechaPago": "2025-03-03T16:45:00",
+    "metodoPagoId": 2,
+    "totalBruto": 600,
+    "valorDescuento": 30,
+    "totalNeto": 570,
+    "usuarioId": 1
+  },
+  {
+    "id": 7,
+    "codComprobante": "PAG0007",
+    "fechaPago": "2025-03-04T09:50:00",
+    "metodoPagoId": 1,
+    "totalBruto": 350,
+    "valorDescuento": 0,
+    "totalNeto": 350,
+    "usuarioId": 2
+  },
+  {
+    "id": 8,
+    "codComprobante": "PAG0008",
+    "fechaPago": "2025-03-04T13:20:00",
+    "metodoPagoId": 2,
+    "totalBruto": 800,
+    "valorDescuento": 50,
+    "totalNeto": 750,
+    "usuarioId": 3
+  },
+  {
+    "id": 9,
+    "codComprobante": "PAG0009",
+    "fechaPago": "2025-03-05T10:40:00",
+    "metodoPagoId": 1,
+    "totalBruto": 250,
+    "valorDescuento": 0,
+    "totalNeto": 250,
+    "usuarioId": 4
+  },
+  {
+    "id": 10,
+    "codComprobante": "PAG0010",
+    "fechaPago": "2025-03-05T17:15:00",
+    "metodoPagoId": 2,
+    "totalBruto": 1000,
+    "valorDescuento": 100,
+    "totalNeto": 900,
+    "usuarioId": 5
+  },
+  {
+    "id": 11,
+    "codComprobante": "PAG0011",
+    "fechaPago": "2025-03-06T08:55:00",
+    "metodoPagoId": 1,
+    "totalBruto": 300,
+    "valorDescuento": 0,
+    "totalNeto": 300,
+    "usuarioId": 1
+  },
+  {
+    "id": 12,
+    "codComprobante": "PAG0012",
+    "fechaPago": "2025-03-06T15:30:00",
+    "metodoPagoId": 2,
+    "totalBruto": 650,
+    "valorDescuento": 50,
+    "totalNeto": 600,
+    "usuarioId": 2
+  },
+  {
+    "id": 13,
+    "codComprobante": "PAG00113",
+    "fechaPago": "2025-03-07T09:20:00",
+    "metodoPagoId": 1,
+    "totalBruto": 500,
+    "valorDescuento": 20,
+    "totalNeto": 480,
+    "usuarioId": 3
+  },
+  {
+    "id": 14,
+    "codComprobante": "PAG0014",
+    "fechaPago": "2025-03-07T12:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 400,
+    "valorDescuento": 0,
+    "totalNeto": 400,
+    "usuarioId": 4
+  },
+  {
+    "id": 15,
+    "codComprobante": "PAG0015",
+    "fechaPago": "2025-03-08T11:10:00",
+    "metodoPagoId": 1,
+    "totalBruto": 750,
+    "valorDescuento": 50,
+    "totalNeto": 700,
+    "usuarioId": 5
+  },
+  {
+    "id": 16,
+    "codComprobante": "PAG0016",
+    "fechaPago": "2025-03-08T16:40:00",
+    "metodoPagoId": 2,
+    "totalBruto": 900,
+    "valorDescuento": 0,
+    "totalNeto": 900,
+    "usuarioId": 1
+  },
+  {
+    "id": 17,
+    "codComprobante": "PAG0017",
+    "fechaPago": "2025-03-09T10:05:00",
+    "metodoPagoId": 1,
+    "totalBruto": 200,
+    "valorDescuento": 0,
+    "totalNeto": 200,
+    "usuarioId": 2
+  },
+  {
+    "id": 18,
+    "codComprobante": "PAG0018",
+    "fechaPago": "2025-03-09T14:50:00",
+    "metodoPagoId": 2,
+    "totalBruto": 550,
+    "valorDescuento": 30,
+    "totalNeto": 520,
+    "usuarioId": 3
+  },
+  {
+    "id": 19,
+    "codComprobante": "PAG0019",
+    "fechaPago": "2025-03-10T09:35:00",
+    "metodoPagoId": 1,
+    "totalBruto": 600,
+    "valorDescuento": 0,
+    "totalNeto": 600,
+    "usuarioId": 4
+  },
+  {
+    "id": 20,
+    "codComprobante": "PAG0020",
+    "fechaPago": "2025-03-10T15:25:00",
+    "metodoPagoId": 2,
+    "totalBruto": 1200,
+    "valorDescuento": 100,
+    "totalNeto": 1100,
+    "usuarioId": 5
+  },
+  {
+    "id": 21,
+    "codComprobante": "0408683588",
+    "fechaPago": "2025-12-15T00:08:47",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 200,
+    "totalNeto": 800,
+    "usuarioId": 1
+  },
+  {
+    "id": 22,
+    "codComprobante": "0617271203",
+    "fechaPago": "2025-12-15T00:20:19",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 200,
+    "totalNeto": 800,
+    "usuarioId": 1
+  },
+  {
+    "id": 23,
+    "codComprobante": "0549422458",
+    "fechaPago": "2025-12-15T00:28:24",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 200,
+    "totalNeto": 800,
+    "usuarioId": 1
+  },
+  {
+    "id": 24,
+    "codComprobante": "0113164827",
+    "fechaPago": "2025-12-15T00:32:59",
+    "metodoPagoId": 1,
+    "totalBruto": 1200,
+    "valorDescuento": 100,
+    "totalNeto": 1100,
+    "usuarioId": 1
+  },
+  {
+    "id": 25,
+    "codComprobante": "0884748692",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 0,
+    "totalNeto": 1000,
+    "usuarioId": 1
+  },
+  {
+    "id": 26,
+    "codComprobante": "0256320903",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+  {
+    "id": 27,
+    "codComprobante": "0185397515",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+  {
+    "id": 28,
+    "codComprobante": "0974337160",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+  {
+    "id": 29,
+    "codComprobante": "0968132668",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+  {
+    "id": 30,
+    "codComprobante": "0137319637",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+    {
+    "id": 31,
+    "codComprobante": "0028100487",
+    "fechaPago": "2025-12-31T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 20,
+    "totalNeto": 780,
+    "usuarioId": 1
+  },
+  {
+    "id": 32,
+    "codComprobante": "0657761711",
+    "fechaPago": "2026-01-02T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 850,
+    "valorDescuento": 100,
+    "totalNeto": 750,
+    "usuarioId": null
+  },
+  {
+    "id": 33,
+    "codComprobante": "0486030551",
+    "fechaPago": "2026-01-02T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 500,
+    "valorDescuento": 50,
+    "totalNeto": 450,
+    "usuarioId": null
+  },
+  {
+    "id": 34,
+    "codComprobante": "0376279876",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 850,
+    "valorDescuento": 40,
+    "totalNeto": 810,
+    "usuarioId": null
+  },
+  {
+    "id": 35,
+    "codComprobante": "0132528862",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 1390,
+    "valorDescuento": 0,
+    "totalNeto": 1390,
+    "usuarioId": null
+  },
+  {
+    "id": 36,
+    "codComprobante": "0717267631",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 400,
+    "valorDescuento": 0,
+    "totalNeto": 400,
+    "usuarioId": null
+  },
+  {
+    "id": 37,
+    "codComprobante": "0139101018",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 930,
+    "valorDescuento": 0,
+    "totalNeto": 930,
+    "usuarioId": null
+  },
+  {
+    "id": 38,
+    "codComprobante": "0526084374",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 500,
+    "valorDescuento": 50,
+    "totalNeto": 450,
+    "usuarioId": null
+  },
+  {
+    "id": 39,
+    "codComprobante": "0580799479",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 800,
+    "valorDescuento": 0,
+    "totalNeto": 800,
+    "usuarioId": null
+  },
+  {
+    "id": 40,
+    "codComprobante": "0154565755",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 350,
+    "valorDescuento": 0,
+    "totalNeto": 350,
+    "usuarioId": null
+  },
+  {
+    "id": 41,
+    "codComprobante": "0753359663",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 500,
+    "valorDescuento": 0,
+    "totalNeto": 500,
+    "usuarioId": null
+  },
+  {
+    "id": 42,
+    "codComprobante": "0123744669",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 1,
+    "totalBruto": 300,
+    "valorDescuento": 0,
+    "totalNeto": 300,
+    "usuarioId": null
+  },
+  {
+    "id": 43,
+    "codComprobante": "0038202050",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 500,
+    "valorDescuento": 0,
+    "totalNeto": 500,
+    "usuarioId": null
+  },
+  {
+    "id": 44,
+    "codComprobante": "0972821247",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 300,
+    "valorDescuento": 0,
+    "totalNeto": 300,
+    "usuarioId": null
+  },
+  {
+    "id": 45,
+    "codComprobante": "0073740024",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 400,
+    "valorDescuento": 0,
+    "totalNeto": 400,
+    "usuarioId": 17
+  },
+  {
+    "id": 46,
+    "codComprobante": "0443823155",
+    "fechaPago": "2026-01-03T00:00:00",
+    "metodoPagoId": 2,
+    "totalBruto": 600,
+    "valorDescuento": 0,
+    "totalNeto": 600,
+    "usuarioId": 17
+  },
+  {
+    "id": 47,
+    "codComprobante": "0918088740",
+    "fechaPago": "2026-01-03T06:47:14.84",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 0,
+    "totalNeto": 1000,
+    "usuarioId": 1
+  },
+  {
+    "id": 48,
+    "codComprobante": "0656363170",
+    "fechaPago": "2026-01-03T06:50:44",
+    "metodoPagoId": 2,
+    "totalBruto": 500,
+    "valorDescuento": 0,
+    "totalNeto": 500,
+    "usuarioId": 17
+  },
+  {
+    "id": 49,
+    "codComprobante": "0944671736",
+    "fechaPago": "2026-01-03T00:55:32",
+    "metodoPagoId": 2,
+    "totalBruto": 480,
+    "valorDescuento": 0,
+    "totalNeto": 480,
+    "usuarioId": 17
+  },
+  {
+    "id": 50,
+    "codComprobante": "0632096531",
+    "fechaPago": "2026-01-05T16:52:38",
+    "metodoPagoId": 1,
+    "totalBruto": 750,
+    "valorDescuento": 0,
+    "totalNeto": 750,
+    "usuarioId": 17
+  },
+  {
+    "id": 51,
+    "codComprobante": "0510173449",
+    "fechaPago": "2026-01-07T23:59:45",
+    "metodoPagoId": 2,
+    "totalBruto": 700,
+    "valorDescuento": 0,
+    "totalNeto": 700,
+    "usuarioId": 17
+  },
+  {
+    "id": 52,
+    "codComprobante": "0638993156",
+    "fechaPago": "2026-01-08T00:00:03",
+    "metodoPagoId": 1,
+    "totalBruto": 450,
+    "valorDescuento": 50,
+    "totalNeto": 400,
+    "usuarioId": 17
+  },
+  {
+    "id": 53,
+    "codComprobante": "0508744050",
+    "fechaPago": "2026-01-08T01:23:03",
+    "metodoPagoId": 1,
+    "totalBruto": 1000,
+    "valorDescuento": 50,
+    "totalNeto": 950,
+    "usuarioId": 17
+  },
+  {
+    "id": 54,
+    "codComprobante": "0441966541",
+    "fechaPago": "2026-01-15T00:23:06",
+    "metodoPagoId": 1,
+    "totalBruto": 2150,
+    "valorDescuento": 0,
+    "totalNeto": 2150,
+    "usuarioId": 17
+  }
+]

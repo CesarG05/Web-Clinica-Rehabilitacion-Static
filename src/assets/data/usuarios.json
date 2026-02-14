@@ -1,0 +1,134 @@
+[
+  {
+      "id": 21,
+      "nombreUsuario": "clinica2025",
+      "nombre": "Clinica",
+      "primerApellido": "Rehabilitación",
+      "segundoApellido": "",
+      "correoElectronico": "clinica@clinica.com",
+      "rol": "administrador",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 20,
+      "nombreUsuario": "marielacan",
+      "nombre": "Mariela",
+      "primerApellido": "Can",
+      "segundoApellido": "",
+      "correoElectronico": "mariela.can@clinica.com",
+      "rol": "administrador",
+      "acceso": false,
+      "password": "clinica2025"
+    },
+    {
+      "id": 17,
+      "nombreUsuario": "cesarchan",
+      "nombre": "Cesar",
+      "primerApellido": "Chan",
+      "segundoApellido": "Tun",
+      "correoElectronico": "chantuncesar@gmail.com",
+      "rol": "administrador",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 15,
+      "nombreUsuario": "juanperez",
+      "nombre": "Juan",
+      "primerApellido": "Perez",
+      "segundoApellido": "Garcia",
+      "correoElectronico": "juanperez123@gmail.com",
+      "rol": "administrador",
+      "acceso": false,
+      "password": "clinica2025"
+    },
+    {
+      "id": 8,
+      "nombreUsuario": "recep3",
+      "nombre": "Marta",
+      "primerApellido": "Jiménez",
+      "segundoApellido": "Flores",
+      "correoElectronico": "recep3@clinica.com",
+      "rol": "recepcionista",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 7,
+      "nombreUsuario": "recep2",
+      "nombre": "Luis",
+      "primerApellido": "Hernández",
+      "segundoApellido": "Castro",
+      "correoElectronico": "recep2@clinica.com",
+      "rol": "recepcionista",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 6,
+      "nombreUsuario": "recep1",
+      "nombre": "Elena",
+      "primerApellido": "Pérez",
+      "segundoApellido": "Vega",
+      "correoElectronico": "recep1@clinica.com",
+      "rol": "recepcionista",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 5,
+      "nombreUsuario": "fisio3",
+      "nombre": "María",
+      "primerApellido": "García",
+      "segundoApellido": "Torres",
+      "correoElectronico": "fisio3@clinica.com",
+      "rol": "fisioterapeuta",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 4,
+      "nombreUsuario": "fisio2",
+      "nombre": "José",
+      "primerApellido": "Fernández",
+      "segundoApellido": "Ruiz",
+      "correoElectronico": "fisio2@clinica.com",
+      "rol": "fisioterapeuta",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 3,
+      "nombreUsuario": "fisio1",
+      "nombre": "Ana",
+      "primerApellido": "López",
+      "segundoApellido": "Mendoza",
+      "correoElectronico": "fisio1@clinica.com",
+      "rol": "fisioterapeuta",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 2,
+      "nombreUsuario": "admin2",
+      "nombre": "Lucía",
+      "primerApellido": "Martínez",
+      "segundoApellido": "Hernández",
+      "correoElectronico": "admin2@clinica.com",
+      "rol": "administrador",
+      "acceso": true,
+      "password": "clinica2025"
+    },
+    {
+      "id": 1,
+      "nombreUsuario": "admin1",
+      "nombre": "Carlos",
+      "primerApellido": "Ramírez",
+      "segundoApellido": "Gómez",
+      "correoElectronico": "admin1@clinica.com",
+      "rol": "administrador",
+      "acceso": true,
+      "password": "clinica2025"
+    }
+]

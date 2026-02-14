@@ -1,0 +1,14 @@
+[
+    {
+        "estadoId": 1,
+        "estado": "Pendiente"
+    },
+    {
+        "estadoId": 2,
+        "estado": "Realizado"
+    },
+    {
+        "estadoId": 3,
+        "estado": "Cancelado"
+    }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "tratamientoId": 1,
+    "pacienteId": 1,
+    "padecimiento": "Lesión de rodilla",
+    "tratamiento": "Sesiones de fisioterapia y electroterapia",
+    "fechaInicioTratamiento": "2025-01-10",
+    "fechaFinTratamiento": null,
+    "observaciones": "Paciente en progreso de recuperación"
+  },
+  {
+    "tratamientoId": 2,
+    "pacienteId": 2,
+    "padecimiento": "Dolor lumbar crónico",
+    "tratamiento": "Terapia ocupacional y ejercicios de fortalecimiento",
+    "fechaInicioTratamiento": "2025-02-01",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se recomienda seguimiento mensual"
+  },
+  {
+    "tratamientoId": 3,
+    "pacienteId": 3,
+    "padecimiento": "Esguince de tobillo",
+    "tratamiento": "Rehabilitación post-lesión deportiva",
+    "fechaInicioTratamiento": "2025-01-20",
+    "fechaFinTratamiento": "2025-03-15",
+    "observaciones": "Tratamiento completado con éxito"
+  },
+  {
+    "tratamientoId": 4,
+    "pacienteId": 4,
+    "padecimiento": "Parálisis facial leve",
+    "tratamiento": "Electroterapia y terapia de rehabilitación facial",
+    "fechaInicioTratamiento": "2025-02-05",
+    "fechaFinTratamiento": null,
+    "observaciones": "Avances visibles en la movilidad"
+  },
+  {
+    "tratamientoId": 5,
+    "pacienteId": 5,
+    "padecimiento": "Fractura de brazo",
+    "tratamiento": "Fisioterapia progresiva y ejercicios de movilidad",
+    "fechaInicioTratamiento": "2025-01-25",
+    "fechaFinTratamiento": null,
+    "observaciones": "Paciente aún con limitaciones"
+  },
+  {
+    "tratamientoId": 6,
+    "pacienteId": 6,
+    "padecimiento": "Retraso en el lenguaje",
+    "tratamiento": "Terapia del lenguaje infantil",
+    "fechaInicioTratamiento": "2025-01-18",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se trabaja dos veces por semana"
+  },
+  {
+    "tratamientoId": 7,
+    "pacienteId": 7,
+    "padecimiento": "Problemas de voz post cirugía",
+    "tratamiento": "Rehabilitación de la voz",
+    "fechaInicioTratamiento": "2025-02-10",
+    "fechaFinTratamiento": null,
+    "observaciones": "Requiere ejercicios en casa"
+  },
+  {
+    "tratamientoId": 8,
+    "pacienteId": 8,
+    "padecimiento": "Lesión muscular por deporte",
+    "tratamiento": "Masajes deportivos y fortalecimiento",
+    "fechaInicioTratamiento": "2025-01-12",
+    "fechaFinTratamiento": "2025-02-28",
+    "observaciones": "Recuperación completa"
+  },
+  {
+    "tratamientoId": 9,
+    "pacienteId": 9,
+    "padecimiento": "Dolor cervical",
+    "tratamiento": "Sesiones de fisioterapia y ergonomía",
+    "fechaInicioTratamiento": "2025-02-07",
+    "fechaFinTratamiento": null,
+    "observaciones": "Mejoría parcial tras primeras sesiones"
+  },
+  {
+    "tratamientoId": 10,
+    "pacienteId": 10,
+    "padecimiento": "Obesidad",
+    "tratamiento": "Asesoría nutricional básica y actividad física supervisada",
+    "fechaInicioTratamiento": "2025-01-15",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se recomienda continuidad en plan nutricional"
+  },
+  {
+    "tratamientoId": 11,
+    "pacienteId": 11,
+    "padecimiento": "Tendinitis en hombro",
+    "tratamiento": "Terapia manual y ejercicios de estiramiento",
+    "fechaInicioTratamiento": "2025-02-03",
+    "fechaFinTratamiento": null,
+    "observaciones": "Dolor disminuye progresivamente"
+  },
+  {
+    "tratamientoId": 12,
+    "pacienteId": 12,
+    "padecimiento": "Escoliosis leve",
+    "tratamiento": "Corrección postural y ejercicios específicos",
+    "fechaInicioTratamiento": "2025-01-28",
+    "fechaFinTratamiento": null,
+    "observaciones": "Revisión semanal recomendada"
+  },
+  {
+    "tratamientoId": 13,
+    "pacienteId": 13,
+    "padecimiento": "Rehabilitación post cesárea",
+    "tratamiento": "Fortalecimiento del core y terapia de movilidad",
+    "fechaInicioTratamiento": "2025-02-12",
+    "fechaFinTratamiento": null,
+    "observaciones": "Avances adecuados"
+  },
+  {
+    "tratamientoId": 14,
+    "pacienteId": 14,
+    "padecimiento": "Artritis leve en manos",
+    "tratamiento": "Terapia de parafina y movilidad articular",
+    "fechaInicioTratamiento": "2025-01-30",
+    "fechaFinTratamiento": "2025-12-22",
+    "observaciones": "Sesiones dos veces por semana"
+  },
+  {
+    "tratamientoId": 15,
+    "pacienteId": 15,
+    "padecimiento": "Ansiedad en adolescente",
+    "tratamiento": "Terapia ocupacional y actividades sensoriales",
+    "fechaInicioTratamiento": "2025-02-06",
+    "fechaFinTratamiento": null,
+    "observaciones": "Mejor respuesta al tratamiento"
+  },
+  {
+    "tratamientoId": 16,
+    "pacienteId": 16,
+    "padecimiento": "Dificultad motriz infantil",
+    "tratamiento": "Terapia psicomotriz",
+    "fechaInicioTratamiento": "2025-01-22",
+    "fechaFinTratamiento": null,
+    "observaciones": "Requiere apoyo familiar en casa"
+  },
+  {
+    "tratamientoId": 17,
+    "pacienteId": 17,
+    "padecimiento": "Dolor crónico de cuello",
+    "tratamiento": "Fisioterapia manual y tracción cervical",
+    "fechaInicioTratamiento": "2025-02-14",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se recomienda mejorar postura"
+  },
+  {
+    "tratamientoId": 18,
+    "pacienteId": 18,
+    "padecimiento": "Secuelas post COVID-19",
+    "tratamiento": "Ejercicios respiratorios y fortalecimiento",
+    "fechaInicioTratamiento": "2025-02-01",
+    "fechaFinTratamiento": null,
+    "observaciones": "Requiere control de fatiga"
+  },
+  {
+    "tratamientoId": 19,
+    "pacienteId": 19,
+    "padecimiento": "Lumbalgia aguda",
+    "tratamiento": "Crioterapia y estiramientos guiados",
+    "fechaInicioTratamiento": "2025-02-09",
+    "fechaFinTratamiento": null,
+    "observaciones": "Descanso relativo por 2 semanas"
+  },
+  {
+    "tratamientoId": 20,
+    "pacienteId": 20,
+    "padecimiento": "Lesión de muñeca por caída",
+    "tratamiento": "Movilización suave y fortalecimiento progresivo",
+    "fechaInicioTratamiento": "2025-01-26",
+    "fechaFinTratamiento": "2025-12-23",
+    "observaciones": "Usar férula ligera durante actividades"
+  },
+  {
+    "tratamientoId": 21,
+    "pacienteId": 1,
+    "padecimiento": "Inflamación post-esfuerzo en rodilla",
+    "tratamiento": "Crioterapia y ejercicios de baja carga",
+    "fechaInicioTratamiento": "2025-03-01",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se monitorea posible inflamación recurrente"
+  },
+  {
+    "tratamientoId": 22,
+    "pacienteId": 2,
+    "padecimiento": "Rigidez lumbar",
+    "tratamiento": "Masoterapia profunda y estiramientos guiados",
+    "fechaInicioTratamiento": "2025-03-05",
+    "fechaFinTratamiento": null,
+    "observaciones": "Buen avance tras segunda sesión"
+  },
+  {
+    "tratamientoId": 23,
+    "pacienteId": 3,
+    "padecimiento": "Dolor residual en tobillo",
+    "tratamiento": "Fortalecimiento propioceptivo",
+    "fechaInicioTratamiento": "2025-03-20",
+    "fechaFinTratamiento": null,
+    "observaciones": "Readaptación progresiva al movimiento"
+  },
+  {
+    "tratamientoId": 24,
+    "pacienteId": 4,
+    "padecimiento": "Asimetría facial leve",
+    "tratamiento": "Ejercicios faciales avanzados y estimulación muscular",
+    "fechaInicioTratamiento": "2025-03-10",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se observa simetría en aumento"
+  },
+  {
+    "tratamientoId": 25,
+    "pacienteId": 5,
+    "padecimiento": "Dolor leve por movilidad restringida",
+    "tratamiento": "Terapia manual y ejercicios asistidos",
+    "fechaInicioTratamiento": "2025-03-08",
+    "fechaFinTratamiento": null,
+    "observaciones": "El paciente presenta mejor tolerancia al movimiento"
+  },
+  {
+    "tratamientoId": 26,
+    "pacienteId": 6,
+    "padecimiento": "Dificultad en articulación de fonemas",
+    "tratamiento": "Ejercicios de discriminación auditiva",
+    "fechaInicioTratamiento": "2025-03-02",
+    "fechaFinTratamiento": null,
+    "observaciones": "Mejora gradual en pronunciación"
+  },
+  {
+    "tratamientoId": 27,
+    "pacienteId": 7,
+    "padecimiento": "Fatiga vocal",
+    "tratamiento": "Técnicas de respiración y proyección de voz",
+    "fechaInicioTratamiento": "2025-03-06",
+    "fechaFinTratamiento": null,
+    "observaciones": "Recomendado evitar esfuerzos vocales"
+  },
+  {
+    "tratamientoId": 28,
+    "pacienteId": 8,
+    "padecimiento": "Tensión muscular residual",
+    "tratamiento": "Terapia miofascial y estiramientos dinámicos",
+    "fechaInicioTratamiento": "2025-03-12",
+    "fechaFinTratamiento": null,
+    "observaciones": "Dolor disminuye tras la primera semana"
+  },
+  {
+    "tratamientoId": 29,
+    "pacienteId": 9,
+    "padecimiento": "Contractura cervical leve",
+    "tratamiento": "Aplicación de calor y masaje terapéutico",
+    "fechaInicioTratamiento": "2025-03-15",
+    "fechaFinTratamiento": null,
+    "observaciones": "Se sugiere ergonomía en el trabajo"
+  },
+  {
+    "tratamientoId": 30,
+    "pacienteId": 10,
+    "padecimiento": "Sedentarismo prolongado",
+    "tratamiento": "Rutina básica de movilidad y caminata progresiva",
+    "fechaInicioTratamiento": "2025-03-04",
+    "fechaFinTratamiento": null,
+    "observaciones": "Buena respuesta inicial al plan"
+  },
+  {
+    "tratamientoId": 35,
+    "pacienteId": 43,
+    "padecimiento": "Padecimiento ejemplo",
+    "tratamiento": "Tratamiento actualizado",
+    "fechaInicioTratamiento": "2025-11-26",
+    "fechaFinTratamiento": "2025-12-10",
+    "observaciones": "Actualizacion de observacion"
+  },
+  {
+    "tratamientoId": 37,
+    "pacienteId": 30,
+    "padecimiento": "Padeciemiento ejemplo",
+    "tratamiento": "tartamiento ejemplo",
+    "fechaInicioTratamiento": "2025-12-29",
+    "fechaFinTratamiento": null,
+    "observaciones": ""
+  }
+]

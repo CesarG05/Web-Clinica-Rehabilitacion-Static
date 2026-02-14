@@ -1,0 +1,49 @@
+<div class="home-container">
+    <div class="home-header">
+        <!-- Texto bienvenida -->
+        <div class="welcome-text">
+            <h1>¡Bienvenid@, {{ user?.nombre }} {{ user?.primerApellido }}!</h1>
+            <p class="subtitle">Que tengas un buen día 😊</p>
+        </div>
+
+        <!-- Card clínica -->
+        <div class="clinic-card">
+            <div class="logo-container">
+            <img src="{{ infoClinica?.logoUrl }}" alt="Logo Clínica" class="clinic-logo" />
+            </div>
+            <h2 class="clinic-name">{{ infoClinica?.nombreClinica }}</h2>
+        </div>
+    </div>
+
+    <!-- Fecha -->
+    <div class="date-section">
+        <p>{{ formattedDate }}</p>
+    </div>
+
+    <h2 class="section-title">Operativo</h2>
+    <div class="modules-section">
+    @for (module of modulesOperativos; track module.title) {
+        <div class="module-card" (click)="navigateTo(module.route)">
+        <img [src]="module.icon" [alt]="module.title" class="module-icon" />
+        <div class="module-text">
+            <h3>{{ module.title }}</h3>
+            <p>{{ module.subtitle }}</p>
+        </div>
+        </div>
+    }
+    </div>
+
+    <h2 class="section-title">Administrativo</h2>
+    <div class="modules-section">
+    @for (module of modulesAdministrativos; track module.title) {
+        <div class="module-card" (click)="navigateTo(module.route)">
+        <img [src]="module.icon" [alt]="module.title" class="module-icon" />
+        <div class="module-text">
+            <h3>{{ module.title }}</h3>
+            <p>{{ module.subtitle }}</p>
+        </div>
+        </div>
+    }
+    </div>
+
+</div>

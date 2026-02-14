@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "tratamientoId": 1,
+    "nombreDocumento": "Plan de ejercicios rodilla",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-01-12"
+  },
+  {
+    "id": 2,
+    "tratamientoId": 2,
+    "nombreDocumento": "Reporte electroterapia",
+    "rutaDocumento": "assets/documents/torex_radiografia.jpg",
+    "fechaSubida": "2025-01-18"
+  },
+  {
+    "id": 3,
+    "tratamientoId": 3,
+    "nombreDocumento": "Progreso tobillo",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-02"
+  },
+  {
+    "id": 4,
+    "tratamientoId": 4,
+    "nombreDocumento": "Guía de ejercicios faciales",
+    "rutaDocumento": "assets/documents/torex_radiografia.jpg",
+    "fechaSubida": "2025-02-08"
+  },
+  {
+    "id": 5,
+    "tratamientoId": 6,
+    "nombreDocumento": "Audio terapia lenguaje",
+    "rutaDocumento": "assets/documents/torex_radiografia.jpg",
+    "fechaSubida": "2025-02-15"
+  },
+  {
+    "id": 6,
+    "tratamientoId": 7,
+    "nombreDocumento": "Protocolo rehabilitación voz",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-20"
+  },
+  {
+    "id": 7,
+    "tratamientoId": 9,
+    "nombreDocumento": "Recomendación resonancia cervical",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-25"
+  },
+  {
+    "id": 8,
+    "tratamientoId": 10,
+    "nombreDocumento": "Plan nutricional",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-03-01"
+  },
+  {
+    "id": 9,
+    "tratamientoId": 1,
+    "nombreDocumento": "Seguimiento rodilla febrero",
+    "rutaDocumento": "assets/documents/radiografia-rodilla-frontal.jpg",
+    "fechaSubida": "2025-02-10"
+  },
+  {
+    "id": 10,
+    "tratamientoId": 2,
+    "nombreDocumento": "Evaluación lumbar inicial",
+    "rutaDocumento": "assets/documents/radiografia-rodilla-frontal.jpg",
+    "fechaSubida": "2025-02-12"
+  },
+  {
+    "id": 11,
+    "tratamientoId": 3,
+    "nombreDocumento": "Alta médica tobillo",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-03-20"
+  },
+  {
+    "id": 12,
+    "tratamientoId": 4,
+    "nombreDocumento": "Informe de progreso facial",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-22"
+  },
+  {
+    "id": 13,
+    "tratamientoId": 6,
+    "nombreDocumento": "Ejercicios prácticos lenguaje",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-25"
+  },
+  {
+    "id": 14,
+    "tratamientoId": 7,
+    "nombreDocumento": "Evaluación post cirugía de voz",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-03-01"
+  },
+  {
+    "id": 15,
+    "tratamientoId": 9,
+    "nombreDocumento": "Rutina de estiramientos cervicales",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-03-05"
+  },
+  {
+    "id": 16,
+    "tratamientoId": 10,
+    "nombreDocumento": "Control de progreso nutricional",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-03-10"
+  },
+  {
+    "id": 17,
+    "tratamientoId": 11,
+    "nombreDocumento": "Guía de estiramientos para hombro",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-05"
+  },
+  {
+    "id": 18,
+    "tratamientoId": 12,
+    "nombreDocumento": "Ejercicios posturales escoliosis",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-01-30"
+  },
+  {
+    "id": 19,
+    "tratamientoId": 13,
+    "nombreDocumento": "Plan postparto seguro",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-15"
+  },
+  {
+    "id": 20,
+    "tratamientoId": 14,
+    "nombreDocumento": "Ejercicios para artritis en manos",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-02"
+  },
+  {
+    "id": 21,
+    "tratamientoId": 15,
+    "nombreDocumento": "Guía de actividades sensoriales",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-08"
+  },
+  {
+    "id": 22,
+    "tratamientoId": 16,
+    "nombreDocumento": "Plan psicomotriz infantil",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-01-24"
+  },
+  {
+    "id": 23,
+    "tratamientoId": 17,
+    "nombreDocumento": "Rutina para dolor cervical crónico",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-16"
+  },
+  {
+    "id": 24,
+    "tratamientoId": 18,
+    "nombreDocumento": "Ejercicios respiratorios post COVID",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-03"
+  },
+  {
+    "id": 25,
+    "tratamientoId": 19,
+    "nombreDocumento": "Guía de estiramientos lumbalgia",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-02-11"
+  },
+  {
+    "id": 26,
+    "tratamientoId": 20,
+    "nombreDocumento": "Plan de fortalecimiento muñeca",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-01-28"
+  },
+  {
+    "id": 27,
+    "tratamientoId": 35,
+    "nombreDocumento": "Torax",
+    "rutaDocumento": "assets/documents/torex_radiografia.jpg",
+    "fechaSubida": "2025-12-09"
+  },
+  {
+    "id": 28,
+    "tratamientoId": 35,
+    "nombreDocumento": "Rodilla",
+    "rutaDocumento": "assets/documents/radiografia-rodilla.pdf",
+    "fechaSubida": "2025-12-14"
+  },
+  {
+    "id": 29,
+    "tratamientoId": 35,
+    "nombreDocumento": "Radiografia Rodilla",
+    "rutaDocumento": "assets/documents/radiografia-rodilla-frontal.jpg",
+    "fechaSubida": "2025-12-22"
+  }
+]

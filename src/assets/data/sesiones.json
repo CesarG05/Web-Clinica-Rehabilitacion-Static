@@ -1,0 +1,398 @@
+[
+  {
+    "id": 1,
+    "pacienteId": 1,
+    "servicioId": 1,
+    "tratamientoId": 1,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 2,
+    "pacienteId": 1,
+    "servicioId": 2,
+    "tratamientoId": 1,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-17T11:00:00"
+  },
+  {
+    "id": 3,
+    "pacienteId": 2,
+    "servicioId": 3,
+    "tratamientoId": 2,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 4,
+    "pacienteId": 2,
+    "servicioId": 1,
+    "tratamientoId": 2,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-20T10:30:00"
+  },
+  {
+    "id": 5,
+    "pacienteId": 3,
+    "servicioId": 4,
+    "tratamientoId": 3,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-20T11:30:00"
+  },
+  {
+    "id": 6,
+    "pacienteId": 3,
+    "servicioId": 5,
+    "tratamientoId": 3,
+    "estadoId": 3,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 7,
+    "pacienteId": 4,
+    "servicioId": 2,
+    "tratamientoId": 4,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 8,
+    "pacienteId": 4,
+    "servicioId": 6,
+    "tratamientoId": 4,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-28T16:00:00"
+  },
+  {
+    "id": 9,
+    "pacienteId": 5,
+    "servicioId": 1,
+    "tratamientoId": 5,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 10,
+    "pacienteId": 5,
+    "servicioId": 2,
+    "tratamientoId": 5,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-03T11:00:00"
+  },
+  {
+    "id": 11,
+    "pacienteId": 6,
+    "servicioId": 7,
+    "tratamientoId": 6,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 12,
+    "pacienteId": 6,
+    "servicioId": 6,
+    "tratamientoId": 6,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-14T10:30:00"
+  },
+  {
+    "id": 13,
+    "pacienteId": 7,
+    "servicioId": 7,
+    "tratamientoId": 7,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 14,
+    "pacienteId": 7,
+    "servicioId": 2,
+    "tratamientoId": 7,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-18T17:00:00"
+  },
+  {
+    "id": 15,
+    "pacienteId": 8,
+    "servicioId": 5,
+    "tratamientoId": 8,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-19T10:00:00"
+  },
+  {
+    "id": 16,
+    "pacienteId": 8,
+    "servicioId": 4,
+    "tratamientoId": 8,
+    "estadoId": 3,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 17,
+    "pacienteId": 9,
+    "servicioId": 1,
+    "tratamientoId": 9,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 18,
+    "pacienteId": 9,
+    "servicioId": 9,
+    "tratamientoId": 9,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-25T08:30:00"
+  },
+  {
+    "id": 19,
+    "pacienteId": 10,
+    "servicioId": 8,
+    "tratamientoId": 10,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 20,
+    "pacienteId": 10,
+    "servicioId": 9,
+    "tratamientoId": 10,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-01T11:00:00"
+  },
+  {
+    "id": 21,
+    "pacienteId": 1,
+    "servicioId": 1,
+    "tratamientoId": 1,
+    "estadoId": 3,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 22,
+    "pacienteId": 2,
+    "servicioId": 3,
+    "tratamientoId": 2,
+    "estadoId": 3,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 23,
+    "pacienteId": 3,
+    "servicioId": 4,
+    "tratamientoId": 3,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 24,
+    "pacienteId": 4,
+    "servicioId": 2,
+    "tratamientoId": 4,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-06T15:00:00"
+  },
+  {
+    "id": 25,
+    "pacienteId": 5,
+    "servicioId": 1,
+    "tratamientoId": 5,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 26,
+    "pacienteId": 6,
+    "servicioId": 6,
+    "tratamientoId": 6,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-08T10:30:00"
+  },
+  {
+    "id": 27,
+    "pacienteId": 7,
+    "servicioId": 7,
+    "tratamientoId": 7,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 28,
+    "pacienteId": 8,
+    "servicioId": 5,
+    "tratamientoId": 8,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-10T10:00:00"
+  },
+  {
+    "id": 29,
+    "pacienteId": 9,
+    "servicioId": 1,
+    "tratamientoId": 9,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 30,
+    "pacienteId": 10,
+    "servicioId": 8,
+    "tratamientoId": 10,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-03-12T09:00:00"
+  },
+  {
+    "id": 31,
+    "pacienteId": 11,
+    "servicioId": 1,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 32,
+    "pacienteId": 12,
+    "servicioId": 2,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-16T11:00:00"
+  },
+  {
+    "id": 33,
+    "pacienteId": 13,
+    "servicioId": 3,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 34,
+    "pacienteId": 14,
+    "servicioId": 4,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-18T12:00:00"
+  },
+  {
+    "id": 35,
+    "pacienteId": 15,
+    "servicioId": 5,
+    "tratamientoId": null,
+    "estadoId": 3,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 36,
+    "pacienteId": 16,
+    "servicioId": 6,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 37,
+    "pacienteId": 17,
+    "servicioId": 7,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-21T09:00:00"
+  },
+  {
+    "id": 38,
+    "pacienteId": 18,
+    "servicioId": 8,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 39,
+    "pacienteId": 19,
+    "servicioId": 9,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-02-23T11:00:00"
+  },
+  {
+    "id": 40,
+    "pacienteId": 20,
+    "servicioId": 10,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2025-09-30T16:14:15.213201",
+    "fechaAplicacion": "2025-12-21T07:53:01.744"
+  },
+  {
+    "id": 41,
+    "pacienteId": 43,
+    "servicioId": 1,
+    "tratamientoId": 35,
+    "estadoId": 1,
+    "fechaRegistro": "2025-12-23T19:03:41.405917",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 42,
+    "pacienteId": 25,
+    "servicioId": 9,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2026-01-07T01:16:06.28673",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 43,
+    "pacienteId": 1,
+    "servicioId": 8,
+    "tratamientoId": null,
+    "estadoId": 1,
+    "fechaRegistro": "2026-01-13T14:50:16.870565",
+    "fechaAplicacion": null
+  },
+  {
+    "id": 44,
+    "pacienteId": 1,
+    "servicioId": 5,
+    "tratamientoId": null,
+    "estadoId": 2,
+    "fechaRegistro": "2026-01-13T14:50:34.233418",
+    "fechaAplicacion": "2026-01-13T20:50:44.292"
+  }
+]

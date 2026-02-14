@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sesión de fisioterapia general",
+    "descripcion": "Tratamiento personalizado para rehabilitación física.",
+    "costo": 500,
+    "duracionEstimada": "01:00:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 11,
+    "categoriaNombre": "Fisioterapia"
+  },
+  {
+    "id": 2,
+    "nombre": "Electroterapia",
+    "descripcion": "Aplicación de corrientes eléctricas para tratamiento de dolor y recuperación muscular.",
+    "costo": 350,
+    "duracionEstimada": "00:45:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 11,
+    "categoriaNombre": "Fisioterapia"
+  },
+  {
+    "id": 3,
+    "nombre": "Terapia ocupacional infantil",
+    "descripcion": "Estimulación temprana y habilidades motoras.",
+    "costo": 450,
+    "duracionEstimada": "00:50:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 2,
+    "categoriaNombre": "Terapia Ocupacional"
+  },
+  {
+    "id": 4,
+    "nombre": "Rehabilitación post-lesión deportiva",
+    "descripcion": "Tratamiento especializado en lesiones deportivas.",
+    "costo": 600,
+    "duracionEstimada": "01:15:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 3,
+    "categoriaNombre": "Rehabilitación Deportiva"
+  },
+  {
+    "id": 5,
+    "nombre": "Masaje deportivo",
+    "descripcion": "Masaje para recuperación y mejora de rendimiento físico.",
+    "costo": 400,
+    "duracionEstimada": "00:40:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 3,
+    "categoriaNombre": "Rehabilitación Deportiva"
+  },
+  {
+    "id": 6,
+    "nombre": "Terapia del lenguaje infantil",
+    "descripcion": "Tratamiento de trastornos del lenguaje en niños.",
+    "costo": 480,
+    "duracionEstimada": "00:50:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 4,
+    "categoriaNombre": "Terapia del Lenguaje"
+  },
+  {
+    "id": 7,
+    "nombre": "Rehabilitación de la voz",
+    "descripcion": "Terapia para recuperación de la voz tras lesiones o cirugías.",
+    "costo": 520,
+    "duracionEstimada": "01:00:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": 4,
+    "categoriaNombre": "Terapia del Lenguaje"
+  },
+  {
+    "id": 8,
+    "nombre": "Consulta inicial de valoración",
+    "descripcion": "Evaluación clínica integral para diseñar plan de tratamiento.",
+    "costo": 300,
+    "duracionEstimada": "00:30:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": null,
+    "categoriaNombre": null
+  },
+  {
+    "id": 9,
+    "nombre": "Asesoría nutricional básica",
+    "descripcion": "Orientación en hábitos alimenticios saludables.",
+    "costo": 250,
+    "duracionEstimada": "00:30:00",
+    "disponible": true,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": null,
+    "categoriaNombre": null
+  },
+  {
+    "id": 10,
+    "nombre": "Taller grupal de ergonomía",
+    "descripcion": "Sesión educativa sobre posturas correctas y prevención de lesiones.",
+    "costo": 200,
+    "duracionEstimada": "01:30:00",
+    "disponible": false,
+    "fechaRegistro": "2025-09-30",
+    "categoriaId": null,
+    "categoriaNombre": null
+  }
+]
