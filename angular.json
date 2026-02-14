@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/web-clinica-rahabilitacion",
+            "outputPath": "dist/web-clinica-reahabilitacion",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
